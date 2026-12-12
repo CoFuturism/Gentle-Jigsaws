@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Gentle Jigsaws** · Effective Nov 30, 2026
+**Gentle Jigsaws** · Effective Dec 12, 2026
 
 > **TL:DR -- Everyone plays nice with each other, ok?**
 
