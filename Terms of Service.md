@@ -45,7 +45,7 @@ The Game does not show advertising. Any payments are made through Google Play, a
 
 ## 8. Your data and privacy
 
-Our Privacy Policy, available at \[link to privacy policy\], explains how the Game and its related services handle personal information. It forms the other part of these terms.
+Our Privacy Policy, available [here](https://github.com/CoFuturism/Gentle-Jigsaws/blob/main/Privacy%20Policy.md), explains how the Game and its related services handle personal information. It forms the other part of these terms.
 
 ## 9. Changes and your saved progress
 
