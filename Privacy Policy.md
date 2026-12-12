@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Gentle Jigsaws** · Effective Nov 30, 2026
+**Gentle Jigsaws** · Effective Dec 12, 2026
 
 > **TL:DR -- We gather and keep as little as humanly possible. Your data will never be sold, and only the bare minimum is collected to ensure everything runs properly.**
 
